@@ -280,7 +280,7 @@ export default function LeanCanvas() {
             hopefully provides you a starting point for new ideas.
             <br></br>
             It is important to note that the approach suggested by
-            OpenAI&rsquo;s GPT 3.5 model should not be viewed as an endorsement.
+            OpenAI&rsquo;s GPT 4o model should not be viewed as an endorsement.
           </p>
           <div className="relative w-full h-full flex-col sm:flex items-center justify-center">
             <div className="flex flex-col w-full lg:w-2/3 2xl:w-1/3 bg-white shadow-lg rounded-lg p-2">
